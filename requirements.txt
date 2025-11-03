@@ -1,0 +1,22 @@
+# # flask==3.0.1
+# waitress
+# # gunicorn==21.2.0
+# # pandas
+# # numpy
+# # flask
+# # requests
+# # joblib
+# flask
+# # gunicorn
+# pandas
+# numpy
+# scikit-learn
+
+flask
+pandas
+numpy
+scikit-learn
+waitress
+# pywinpty only on Windows
+pywinpty; sys_platform == "win32"
+
